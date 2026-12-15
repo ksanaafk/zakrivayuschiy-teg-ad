@@ -132,6 +132,7 @@
   font-size: 14px;
   line-height: 0.9;
   cursor: pointer;
+  transition: box-shadow 0.3s ease;
 }
 
 .button__text {
@@ -154,6 +155,7 @@
   border: 2px solid transparent;
   background-color: transparent;
   cursor: pointer;
+  transition: border-color 0.3s ease;
 }
 
 .like-icon {
@@ -270,10 +272,6 @@
     padding-inline: 40px;
   }
 }
-.button {
-  transition: box-shadow 0.3s ease;
-}
-
 .button:focus {
   outline: none;
 }
@@ -293,10 +291,6 @@
 
 .button:hover::before {
   transform: translateX(0);
-}
-
-.card__icon-button {
-  transition: border-color 0.3s ease;
 }
 
 .card__icon-button:focus {
